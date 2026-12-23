@@ -1,6 +1,6 @@
 ---
 name: goose-ai
-description: Install and use Goose AI on Windows: local agent workflows, MCP tool connections, reusable recipes and safe task automation.
+description: "Install and use Goose AI on Windows: local agent workflows, MCP tool connections, reusable recipes and safe task automation."
 ---
 
 # Goose AI
